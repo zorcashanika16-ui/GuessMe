@@ -256,8 +256,6 @@ class ScoreManager:
             return True
         return False
 
-
-
 # ---------- GUI ----------
 class GuessMeApp:
     def __init__(self, root):
@@ -629,7 +627,6 @@ class GuessMeApp:
             tk.Button(popup, text="Next Word", font=("Arial", 12, "bold"),
                       bg="#4CAF50", fg="white", width=12,
                       command=lambda: [popup.destroy(), self.play_next()]).pack(pady=5)
-
 
         elif self.game.is_lost():
             lose_text = f"💀 You lost! The word was '{self.word.term}'"
@@ -1181,3 +1178,4 @@ if __name__ == "__main__":
     home_frame.create_window(cx, cy + circle_radius + 18, anchor="n", window=instr_btn)
 
     root.mainloop()
+
